@@ -19,7 +19,7 @@ const TIKTOK_URL     = "https://tiktok.com/@colift.app";
   window.history.replaceState(null,'',url.pathname+url.search+url.hash);
   const banner=document.createElement('aside');banner.setAttribute('role','alert');
   banner.style.cssText='position:fixed;z-index:100;top:86px;left:16px;right:16px;max-width:640px;margin:auto;padding:18px;border-radius:18px;background:#18121f;border:1px solid #a100ff;color:#fff;box-shadow:0 12px 40px #0008;display:flex;gap:16px;align-items:center';
-  const text=document.createElement('p');text.style.margin='0';text.textContent='Sign-in wasn’t completed. Return to CoLift and try again. Your saved workouts are still there.';
+  const text=document.createElement('p');text.style.margin='0';text.textContent='Sign-in wasn’t completed. Return to colift and try again. Your saved workouts are still there.';
   const dismiss=document.createElement('button');dismiss.type='button';dismiss.className='btn btn-sm';dismiss.textContent='Dismiss';dismiss.addEventListener('click',()=>banner.remove());
   banner.append(text,dismiss);document.body.prepend(banner);
 })();
@@ -60,7 +60,7 @@ function applyStoreLive() {
   if (snote) snote.classList.remove("hidden");
   if (badges) badges.classList.remove("hidden");
   if (link) link.href = storeUrl();
-  document.querySelectorAll("[data-cta]").forEach(button=>{button.textContent="Get CoLift";});
+  document.querySelectorAll("[data-cta]").forEach(button=>{button.textContent="Get colift";});
 }
 if (APP_STORE_LIVE) applyStoreLive();
 /* Self-flipping: ask Apple's public lookup whether the app is listed yet (no key, CORS open).
@@ -143,8 +143,8 @@ if (wl) {
       const done = document.createElement("p");
       done.className = "form-done";
       done.innerHTML = data.already
-        ? "You're already on the list 🎟️. <b>We'll email you the moment CoLift opens.</b>"
-        : "You're in 🎟️. <b>Check your inbox for a confirmation, and we'll email you when CoLift opens.</b>";
+        ? "You're already on the list 🎟️. <b>We'll email you the moment colift opens.</b>"
+        : "You're in 🎟️. <b>Check your inbox for a confirmation, and we'll email you when colift opens.</b>";
       wl.replaceWith(done);
     } catch (err) {
       btn.disabled = false; btn.textContent = btnText;
@@ -171,8 +171,8 @@ if (preview && typeof preview.showModal === 'function') {
     previewTrigger = trigger;
     const image = document.getElementById('screen-preview-image');
     image.src = source.href;
-    image.alt = trigger.querySelector('img')?.alt || 'CoLift app preview';
-    document.getElementById('screen-preview-caption').textContent = trigger.dataset.caption || 'Upcoming CoLift update';
+    image.alt = trigger.querySelector('img')?.alt || 'colift app preview';
+    document.getElementById('screen-preview-caption').textContent = trigger.dataset.caption || 'Upcoming colift update';
     preview.showModal();
     document.body.classList.add('m-preview-open');
     preview.querySelector('button').focus();

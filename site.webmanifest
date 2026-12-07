@@ -1,0 +1,16 @@
+{
+  "name": "colift.",
+  "short_name": "colift.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F9F4EB",
+  "theme_color": "#E2CDF6",
+  "icons": [
+    {
+      "src": "/assets/colift-icon-20261207.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
