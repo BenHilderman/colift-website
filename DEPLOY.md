@@ -18,18 +18,18 @@ Review the homepage at phone and desktop widths, screenshot enlargement, FAQ con
 
 ## Content and assets
 
-- `index.html` and `marketing.css`: current workout-loop marketing page.
+- `index.html`, `waitlist.css` and `waitlist.js`: current January campaign homepage, signup flow and screenshot enlargement.
 - `styles.css`: shared styling retained for support, legal and invite pages.
 - `app.js`: App Store/campaign links, existing invite-page compatibility and auth-return cleanup; homepage screenshot dialog.
-- `assets/screens/2026-11-preview/`: captures of actual current app UI. Sample and illustrative content is labelled; these preview an upcoming update.
-- `_handoff/screenshot-provenance.json`: capture provenance and asset hashes.
-- `_handoff/og-workout-loop.html`: source layout for the social preview PNG.
-- `assets/og-workout-loop-20261114.png`: versioned Open Graph/Twitter image.
+- `assets/screens/2026-12-14/`: unchanged fresh local app captures. Local preview and sample content are labelled; these do not verify the distributed app.
+- `_handoff/screenshot-provenance-20261214.json`: current screenshot and authentic founder-photo provenance and asset hashes.
+- `_handoff/website-preview-20261214.html`: source layout for the current social preview.
+- `assets/website-preview-20261214.jpg`: versioned Open Graph image.
 
 ## Availability and data
 
-The public App Store app is available for iPhone. Homepage calls to action are ordinary working links even without JavaScript. Do not restore an early-access email form on the homepage while the app is already available.
+The public App Store app is already available for iPhone. The homepage email form collects January movement campaign updates, not early access to an unavailable app. January 1 is a campaign kickoff, not a claimed app or feature release date. The existing signup endpoint and data fields are preserved.
 
-Video imports and new subscription purchases remain disabled. The site identifies these as upcoming and distinguishes preview screens from the current App Store version. It does not publish the app, enable backend flags or change subscription products.
+Current distributed video-import availability and eligibility are not established by local previews. Copy leads with workout instructions and the required review step, and makes no promise of a particular platform import, future release or new subscription purchase. This site update does not publish the app, enable backend flags or change subscription products.
 
 Keep privacy, terms, deletion and safety links intact. The marketing update adds no advertising SDK, visitor tracking or email collection.

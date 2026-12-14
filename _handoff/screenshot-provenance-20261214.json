@@ -1,0 +1,30 @@
+{
+  "updated": "2026-12-14",
+  "capture_source": "outputs/colift-current-pages-20261214",
+  "source_type": "Fresh local web-client captures, isolated review fixtures; not distributed-app verification",
+  "screens": [
+    {
+      "file": "assets/screens/2026-12-14/09-import-workout.png",
+      "sha256": "fe3bf73188682f1ab8897011f9d9d6571866ce8c75a1b08ffcfa6a7bab7e0e82",
+      "sample": true
+    },
+    {
+      "file": "assets/screens/2026-12-14/15-session.png",
+      "sha256": "9b1aea5c0f6ca867e8b74f757e63c283d3ed09c87de266a80ffe464efe8ab09c",
+      "sample": true
+    },
+    {
+      "file": "assets/screens/2026-12-14/04-saved.png",
+      "sha256": "140674491d71e7b2f472a897ef39f4f9dcbb389600f5f3a721da9a295f05dd7d",
+      "sample": true
+    }
+  ],
+  "founder_photo": {
+    "source": "website/colift-website/resources/betterfitben-avatar.jpg",
+    "destination": "assets/ben-founder-20261214.jpg",
+    "treatment": "Original authentic photograph copied unchanged, circular CSS crop",
+    "sha256": "8acece84e4573dc81c2ef214ed5322538e7b84a35cc960436629bfc88ed28f3a"
+  },
+  "hero": "Existing generated studio/iPhone scene retained with unchanged latest app screenshot layered in HTML/CSS over the display. No generated UI text. Movement reference is generated.",
+  "feature_claims": "Instruction entry, required review, optional logging, Saved; no specific video platform import promise or unreleased feature/date promise."
+}
