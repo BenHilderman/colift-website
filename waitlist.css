@@ -17,3 +17,19 @@
 .preview-close{position:absolute;top:10px;right:12px;min-height:34px;padding:4px 12px;border:1px solid #123d2b40;border-radius:12px;background:#f9f4eb;color:#123d2b;font-weight:600}
 .preview-close span{margin-left:12px}.preview-open{overflow:hidden}
 @media(max-width:760px){.hero-photo .hero-device{max-height:none}.date{line-height:1.5;max-width:290px}}
+
+/* Finish pass: consistent phone presentation and card rhythm at every width. */
+.features{align-items:stretch;gap:24px}
+.feature{display:flex;flex-direction:column;padding:26px 24px 24px}
+.feature h3{min-height:61px;margin-bottom:16px}
+.feature p{min-height:0;margin-bottom:26px;line-height:1.6}
+.screen{height:auto;max-width:228px;width:100%;margin: auto auto 0;border:6px solid #1c211f;border-radius:30px;box-shadow:0 8px 22px #123d2b0c}
+.screen img{width:100%;height:auto}
+.view-screen{align-self:center;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:44px;margin:14px 0 0;padding:8px 14px;background:transparent;border:1px solid #123d2b30;border-radius:12px;color:var(--ink);font-size:13px;font-weight:600}
+.view-screen:hover{background:#ffffff5c;border-color:#123d2b70}
+.date{line-height:1.6}.fields input:focus-visible{outline-offset:2px}
+.origin{gap:48px}.founder{margin:28px 0}.founder>img{width:88px;height:88px}
+.hero-photo figcaption{color:#345a46;line-height:1.6;padding:14px 22px}
+.availability{line-height:1.7;max-width:760px}
+@media(max-width:760px){.feature{padding:28px 24px 24px}.feature h3{min-height:0}.feature p{margin-bottom:26px}.screen{height:auto;max-width:244px;margin-top:0}.view-screen{margin-top:18px}.origin{gap:12px}.date{max-width:none}.hero-copy{padding-top:30px;padding-bottom:30px}}
+@media(max-width:360px){.nav{gap:12px;padding:20px}.nav img{width:100px}.nav .small-button{padding:10px;font-size:12px}h1{font-size:40px}.hero-copy{padding:28px 22px}.lead{font-size:20px}.feature{padding:24px 20px}}

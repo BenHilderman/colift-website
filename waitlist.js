@@ -3,8 +3,9 @@
  const preview = document.getElementById('screen-preview');
  if (!preview || typeof preview.showModal !== 'function') return;
  let opener;
- document.querySelectorAll('.screen-link').forEach(link => link.addEventListener('click', event => {
-  event.preventDefault(); opener = link;
+ document.querySelectorAll('.screen-link, .view-screen').forEach(control => control.addEventListener('click', event => {
+  const link = control.matches('.screen-link') ? control : control.closest('.feature').querySelector('.screen-link');
+  event.preventDefault(); opener = control;
   const img = preview.querySelector('img');
   img.src = link.href; img.alt = link.querySelector('img').alt;
   preview.showModal(); document.body.classList.add('preview-open');
